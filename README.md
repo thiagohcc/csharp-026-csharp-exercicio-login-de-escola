@@ -45,9 +45,9 @@ Neste exercício, verificamos se você é capaz de:
 
   1. Clone o repositório
 
-  - Use o comando: `git clone git@github.com:tryber/csharp-0x-exercicio-login-de-escola.git`.
+  - Use o comando: `git clone git@github.com:tryber/csharp-026-csharp-exercicio-login-de-escola.git`.
   - Entre na pasta do repositório que você acabou de clonar:
-    - `cd csharp-0x-exercicio-login-de-escola`
+    - `cd csharp-026-csharp-exercicio-login-de-escola`
 
   2. Instale as dependências
 
@@ -61,7 +61,7 @@ Neste exercício, verificamos se você é capaz de:
     - Exemplo: `git checkout master`
   - Agora, crie uma branch à qual você vai submeter os `commits` do seu projeto
     - Você deve criar uma branch no seguinte formato: `nome-de-usuario-nome-do-projeto`
-    - Exemplo: `git checkout -b joaozinho-csharp-0x-exercicio-login-de-escola`
+    - Exemplo: `git checkout -b joaozinho-csharp-026-csharp-exercicio-login-de-escola`
 
   4. Adicione as mudanças ao _stage_ do Git e faça um `commit`
 
@@ -78,11 +78,11 @@ Neste exercício, verificamos se você é capaz de:
 
   5. Adicione a sua branch com o novo `commit` ao repositório remoto
 
-  - Usando o exemplo anterior: `git push -u origin joaozinho-csharp-0x-exercicio-login-de-escola`
+  - Usando o exemplo anterior: `git push -u origin joaozinho-csharp-026-csharp-exercicio-login-de-escola`
 
   6. Crie um novo `Pull Request` _(PR)_
 
-  - Vá até a página de _Pull Requests_ do [repositório no GitHub](https://github.com/tryber/csharp-0x-exercicio-login-de-escola`/pulls)
+  - Vá até a página de _Pull Requests_ do [repositório no GitHub](https://github.com/tryber/csharp-026-csharp-exercicio-login-de-escola`/pulls)
   - Clique no botão verde _"New pull request"_
   - Clique na caixa de seleção _"Compare"_ e escolha a sua branch **com atenção**
   - Coloque um título para a sua _Pull Request_
@@ -90,7 +90,7 @@ Neste exercício, verificamos se você é capaz de:
   - Clique no botão verde _"Create pull request"_
   - Adicione uma descrição para o _Pull Request_ e clique no botão verde _"Create pull request"_
   - **Não se preocupe em preencher mais nada por enquanto!**
-  - Volte até a [página de _Pull Requests_ do repositório](https://github.com/tryber/csharp-0x-exercicio-login-de-escola`/pulls) e confira que o seu _Pull Request_ está criado
+  - Volte até a [página de _Pull Requests_ do repositório](https://github.com/tryber/csharp-026-csharp-exercicio-login-de-escola`/pulls) e confira que o seu _Pull Request_ está criado
 
 </details>
 
